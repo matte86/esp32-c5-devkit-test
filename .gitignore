@@ -1,0 +1,8 @@
+# PlatformIO
+.pio/
+
+# VSCode
+.vscode/
+
+# Build artifacts
+build/
