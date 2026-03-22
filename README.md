@@ -1,6 +1,6 @@
 # ESP32-C5 DevKit Test
 
-A simple blink test project for the **ESP32-C5-DevKitC-1 (N16R8)** board — 16 MB Flash, 8 MB PSRAM.
+A simple blink test project for the **[ESP32-C5-DevKitC-1 (N16R8)](https://www.waveshare.com/wiki/ESP32-C5-WIFI6-KIT-NXRX)** board — 16 MB Flash, 8 MB PSRAM.
 
 ## What it does
 
