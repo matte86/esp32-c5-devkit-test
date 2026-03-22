@@ -18,7 +18,7 @@ Toggles the onboard RGB LED (blue) at 500 ms intervals and prints status over US
 ## Project Setup
 
 - **Framework:** Arduino (via PlatformIO)
-- **Platform:** `espressif32@55.3.35`
+- **Platform:** `espressif32@55.03.37` (fork from [pioarduino](https://github.com/espressif/arduino-esp32/discussions/11472))
 - **Custom board:** [`boards/esp32-c5-devkitc1-n16r8.json`](boards/esp32-c5-devkitc1-n16r8.json)
 - **Serial monitor:** 115200 baud
 - **Debug:** Built-in JTAG @ 12 MHz
